@@ -1,0 +1,900 @@
+{
+  "rooms": [
+    {
+      "name": "楼梯间",
+      "intro": "楼梯被卷帘门封死了，焊口还是新的。只有一条路：往里。",
+      "tiles": [
+        "##########",
+        "#S.......#",
+        "#........#",
+        "#...T....#",
+        "#........#",
+        "#........#",
+        "#####D####"
+      ],
+      "enemies": [],
+      "npcs": [],
+      "spots": [
+        {
+          "id": "stairs",
+          "pos": {
+            "x": 1,
+            "y": 1
+          },
+          "label": "被封的楼梯"
+        }
+      ],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 5,
+            "y": 6
+          },
+          "direction": "south"
+        }
+      ],
+      "id": "stair_hall"
+    },
+    {
+      "name": "北侧走廊",
+      "intro": "应急灯每隔三米一盏，绿光，够你看清地面。地上的拖痕是湿的。",
+      "tiles": [
+        "####D###############",
+        "#D................D#",
+        "#..................#",
+        "#..................#",
+        "####D####D####D#####"
+      ],
+      "enemies": [
+        {
+          "id": "zombie",
+          "pos": {
+            "x": 7,
+            "y": 2
+          },
+          "facing": {
+            "x": 1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 13,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "walker",
+          "pos": {
+            "x": 14,
+            "y": 3
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 10,
+              "y": 3
+            },
+            {
+              "x": 17,
+              "y": 3
+            }
+          ]
+        }
+      ],
+      "npcs": [],
+      "spots": [],
+      "exits": [
+        {
+          "room": "stair_hall",
+          "cell": {
+            "x": 4,
+            "y": 0
+          },
+          "direction": "north"
+        },
+        {
+          "room": "storage",
+          "cell": {
+            "x": 1,
+            "y": 1
+          },
+          "direction": "west"
+        },
+        {
+          "room": "duty_room",
+          "cell": {
+            "x": 18,
+            "y": 1
+          },
+          "direction": "east"
+        },
+        {
+          "room": "room_402",
+          "cell": {
+            "x": 4,
+            "y": 4
+          },
+          "direction": "door_402"
+        },
+        {
+          "room": "lobby",
+          "cell": {
+            "x": 9,
+            "y": 4
+          },
+          "direction": "lobby"
+        },
+        {
+          "room": "guest_room",
+          "cell": {
+            "x": 14,
+            "y": 4
+          },
+          "direction": "guest"
+        }
+      ],
+      "id": "corridor_n"
+    },
+    {
+      "name": "储物间",
+      "intro": "柜子倒了一地，地上全是碎玻璃。墙角靠着一根钢管。",
+      "tiles": [
+        "#########",
+        "#CC.....#",
+        "#.......#",
+        "#...T...#",
+        "#.......#",
+        "#.......D"
+      ],
+      "enemies": [
+        {
+          "id": "walker",
+          "pos": {
+            "x": 6,
+            "y": 2
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 4
+            }
+          ]
+        }
+      ],
+      "npcs": [],
+      "spots": [
+        {
+          "id": "storage_locker",
+          "pos": {
+            "x": 1,
+            "y": 1
+          },
+          "label": "储物柜"
+        },
+        {
+          "id": "medkit_box",
+          "pos": {
+            "x": 7,
+            "y": 4
+          },
+          "label": "急救箱"
+        }
+      ],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 8,
+            "y": 5
+          },
+          "direction": "east"
+        }
+      ],
+      "id": "storage"
+    },
+    {
+      "name": "值班室",
+      "intro": "日光灯在闪。一个穿制服的人趴在桌上，手还按在键盘上。",
+      "tiles": [
+        "##########",
+        "D........#",
+        "#C...T...#",
+        "#........#",
+        "#...T....#",
+        "##########"
+      ],
+      "enemies": [],
+      "npcs": [
+        {
+          "id": "agui",
+          "pos": {
+            "x": 7,
+            "y": 3
+          },
+          "label": "疯子阿贵"
+        }
+      ],
+      "spots": [
+        {
+          "id": "duty_locker",
+          "pos": {
+            "x": 1,
+            "y": 2
+          },
+          "label": "药柜"
+        },
+        {
+          "id": "duty_desk",
+          "pos": {
+            "x": 5,
+            "y": 2
+          },
+          "label": "值班桌面"
+        },
+        {
+          "id": "medkit_box",
+          "pos": {
+            "x": 8,
+            "y": 4
+          },
+          "label": "急救箱"
+        }
+      ],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 0,
+            "y": 1
+          },
+          "direction": "west"
+        }
+      ],
+      "id": "duty_room"
+    },
+    {
+      "name": "402 室",
+      "intro": "门是防盗门，三道锁全锁着。门缝下透出一线光 —— 里面有人。",
+      "tiles": [
+        "####D####",
+        "#.......#",
+        "#..B....#",
+        "#.......#",
+        "#...T...#",
+        "#########"
+      ],
+      "enemies": [],
+      "npcs": [
+        {
+          "id": "chen",
+          "pos": {
+            "x": 4,
+            "y": 3
+          },
+          "label": "陈叔"
+        }
+      ],
+      "spots": [],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 4,
+            "y": 0
+          },
+          "direction": "north"
+        }
+      ],
+      "id": "room_402"
+    },
+    {
+      "name": "客房",
+      "intro": "床垫散在地上，其中一具「尸体」的姿势，和别人不太一样。",
+      "tiles": [
+        "####D####",
+        "#.......#",
+        "#..B.B..#",
+        "#.......#",
+        "#.......#",
+        "#########"
+      ],
+      "enemies": [
+        {
+          "id": "cadaver",
+          "pos": {
+            "x": 3,
+            "y": 2
+          },
+          "facing": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "id": "walker",
+          "pos": {
+            "x": 6,
+            "y": 3
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ],
+      "npcs": [],
+      "spots": [
+        {
+          "id": "bed_mattress",
+          "pos": {
+            "x": 6,
+            "y": 2
+          },
+          "label": "床垫"
+        },
+        {
+          "id": "medkit_box",
+          "pos": {
+            "x": 7,
+            "y": 4
+          },
+          "label": "急救箱"
+        }
+      ],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 4,
+            "y": 0
+          },
+          "direction": "north"
+        }
+      ],
+      "id": "guest_room"
+    },
+    {
+      "name": "中央大堂",
+      "intro": "空间一下子开阔了。两侧的房间里传来拖行声，不止一处。",
+      "tiles": [
+        "#####D######",
+        "#..........#",
+        "#..........#",
+        "D....X.....D",
+        "#..........#",
+        "#..........#",
+        "############"
+      ],
+      "enemies": [
+        {
+          "id": "zombie",
+          "pos": {
+            "x": 3,
+            "y": 2
+          },
+          "facing": {
+            "x": 1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            }
+          ]
+        },
+        {
+          "id": "walker",
+          "pos": {
+            "x": 8,
+            "y": 3
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 8,
+              "y": 3
+            },
+            {
+              "x": 8,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ]
+        },
+        {
+          "id": "screamer",
+          "pos": {
+            "x": 5,
+            "y": 4
+          },
+          "facing": {
+            "x": 0,
+            "y": -1
+          }
+        }
+      ],
+      "npcs": [],
+      "spots": [],
+      "exits": [
+        {
+          "room": "corridor_n",
+          "cell": {
+            "x": 5,
+            "y": 0
+          },
+          "direction": "north"
+        },
+        {
+          "room": "corridor_s",
+          "cell": {
+            "x": 0,
+            "y": 3
+          },
+          "direction": "west"
+        },
+        {
+          "room": "exit_hall",
+          "cell": {
+            "x": 11,
+            "y": 3
+          },
+          "direction": "east"
+        }
+      ],
+      "id": "lobby"
+    },
+    {
+      "name": "南侧走廊",
+      "intro": "比北侧窄。天花板上有一道很长的抓痕，从走廊这头拖到那头。",
+      "tiles": [
+        "####################",
+        "#..................D",
+        "#..................#",
+        "####D########D######"
+      ],
+      "enemies": [
+        {
+          "id": "crawler",
+          "pos": {
+            "x": 6,
+            "y": 1
+          },
+          "facing": {
+            "x": 1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 15,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "id": "hound",
+          "pos": {
+            "x": 15,
+            "y": 2
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 11,
+              "y": 2
+            },
+            {
+              "x": 18,
+              "y": 2
+            }
+          ]
+        }
+      ],
+      "npcs": [],
+      "spots": [],
+      "exits": [
+        {
+          "room": "lobby",
+          "cell": {
+            "x": 19,
+            "y": 1
+          },
+          "direction": "east"
+        },
+        {
+          "room": "empty_room",
+          "cell": {
+            "x": 4,
+            "y": 3
+          },
+          "direction": "empty"
+        },
+        {
+          "room": "utility",
+          "cell": {
+            "x": 13,
+            "y": 3
+          },
+          "direction": "utility"
+        }
+      ],
+      "id": "corridor_s"
+    },
+    {
+      "name": "空房",
+      "intro": "家具都搬空了，只剩一张床垫。床垫下面鼓着一块。",
+      "tiles": [
+        "####D####",
+        "#.......#",
+        "#...B...#",
+        "#.......#",
+        "#.......#",
+        "#########"
+      ],
+      "enemies": [
+        {
+          "id": "walker",
+          "pos": {
+            "x": 2,
+            "y": 3
+          },
+          "facing": {
+            "x": 1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ]
+        }
+      ],
+      "npcs": [],
+      "spots": [],
+      "exits": [
+        {
+          "room": "corridor_s",
+          "cell": {
+            "x": 4,
+            "y": 0
+          },
+          "direction": "north"
+        }
+      ],
+      "id": "empty_room"
+    },
+    {
+      "name": "杂物间",
+      "intro": "拖把、水桶、一具涨得不成样子的东西。它走得很慢 —— 但你别在它旁边开枪。",
+      "tiles": [
+        "####D####",
+        "#C.....C#",
+        "#.......#",
+        "#...R...#",
+        "#.......#",
+        "#########"
+      ],
+      "enemies": [
+        {
+          "id": "bloater",
+          "pos": {
+            "x": 4,
+            "y": 2
+          },
+          "facing": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ],
+      "npcs": [],
+      "spots": [
+        {
+          "id": "seal_912",
+          "pos": {
+            "x": 7,
+            "y": 4
+          },
+          "label": "墙上的封条"
+        }
+      ],
+      "exits": [
+        {
+          "room": "corridor_s",
+          "cell": {
+            "x": 4,
+            "y": 0
+          },
+          "direction": "north"
+        }
+      ],
+      "id": "utility"
+    },
+    {
+      "name": "安全出口",
+      "intro": "消防门就在前面。门内侧有人写过字 —— 已经干成褐色了。",
+      "tiles": [
+        "##########",
+        "D........#",
+        "#........#",
+        "#...E....#",
+        "#........#",
+        "##########"
+      ],
+      "enemies": [
+        {
+          "id": "zombie",
+          "pos": {
+            "x": 6,
+            "y": 3
+          },
+          "facing": {
+            "x": -1,
+            "y": 0
+          },
+          "patrol": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 7,
+              "y": 2
+            }
+          ]
+        }
+      ],
+      "npcs": [],
+      "spots": [
+        {
+          "id": "blood_words",
+          "pos": {
+            "x": 8,
+            "y": 2
+          },
+          "label": "门内侧的血字"
+        }
+      ],
+      "exits": [
+        {
+          "room": "lobby",
+          "cell": {
+            "x": 0,
+            "y": 1
+          },
+          "direction": "west"
+        }
+      ],
+      "id": "exit_hall"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "walker",
+      "name": "逐尸",
+      "desc": "半张脸没了，走得很慢。一只不可怕 —— 可怕的是它们从不单独出现。",
+      "dp_attack": 3,
+      "damage_bonus": 0,
+      "defense": 2,
+      "hp": 6,
+      "init": 1,
+      "move": 2,
+      "melee": true,
+      "reward": 3,
+      "tags": [
+        "undead",
+        "horde"
+      ]
+    },
+    {
+      "id": "zombie",
+      "name": "丧尸",
+      "desc": "曾是这栋楼的住户。皮肤灰败，指甲发黑，闻到活人的气味就扑上来。",
+      "dp_attack": 5,
+      "damage_bonus": 1,
+      "defense": 3,
+      "hp": 12,
+      "init": 3,
+      "move": 3,
+      "melee": true,
+      "reward": 8,
+      "tags": [
+        "undead"
+      ]
+    },
+    {
+      "id": "crawler",
+      "name": "爬行者",
+      "desc": "四肢扭曲地伏在走廊天花板上，速度快得不像话。",
+      "dp_attack": 4,
+      "damage_bonus": 2,
+      "defense": 2,
+      "hp": 8,
+      "init": 6,
+      "move": 5,
+      "melee": true,
+      "reward": 6,
+      "tags": [
+        "undead",
+        "fast"
+      ]
+    },
+    {
+      "id": "hound",
+      "name": "尸犬",
+      "desc": "谁家的狗已经看不出来了。它跑起来没有声音，只有爪子刮地的动静。",
+      "dp_attack": 5,
+      "damage_bonus": 2,
+      "defense": 3,
+      "hp": 10,
+      "init": 8,
+      "move": 6,
+      "melee": true,
+      "reward": 9,
+      "tags": [
+        "undead",
+        "fast"
+      ]
+    },
+    {
+      "id": "screamer",
+      "name": "嘶叫者",
+      "desc": "它的喉咙烂穿了，可它还在叫。它自己不咬人 —— 它把会咬人的都叫来。",
+      "dp_attack": 3,
+      "damage_bonus": 0,
+      "defense": 2,
+      "hp": 10,
+      "init": 4,
+      "move": 3,
+      "melee": true,
+      "reward": 12,
+      "tags": [
+        "undead",
+        "caller"
+      ]
+    },
+    {
+      "id": "bloater",
+      "name": "膨胀者",
+      "desc": "肚子涨得像要裂开。它走得很慢，但你最好别在它旁边开枪。",
+      "dp_attack": 4,
+      "damage_bonus": 3,
+      "defense": 5,
+      "hp": 18,
+      "init": 1,
+      "move": 2,
+      "melee": true,
+      "reward": 15,
+      "tags": [
+        "undead",
+        "toxic"
+      ]
+    },
+    {
+      "id": "cadaver",
+      "name": "伏尸",
+      "desc": "它躺在地上一动不动，和旁边的尸体没有区别。你在它旁边站了三秒，它才睁眼。",
+      "dp_attack": 6,
+      "damage_bonus": 2,
+      "defense": 4,
+      "hp": 14,
+      "init": 5,
+      "move": 3,
+      "melee": true,
+      "reward": 12,
+      "tags": [
+        "undead",
+        "ambush"
+      ]
+    },
+    {
+      "id": "brute",
+      "name": "尸王",
+      "desc": "三米高的臃肿巨尸，胸口嵌着半块防盗门。它曾是这座楼的看门人。",
+      "dp_attack": 7,
+      "damage_bonus": 4,
+      "defense": 4,
+      "hp": 34,
+      "init": 2,
+      "move": 2,
+      "melee": true,
+      "reward": 40,
+      "boss": true,
+      "tags": [
+        "undead",
+        "boss"
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "id": "escape",
+      "kind": "main",
+      "name": "活着离开",
+      "desc": "在尸潮吞没整栋楼之前，找到一楼安全出口的钥匙并离开公寓。",
+      "hint_active": "找到公寓一层的安全出口钥匙，前往大门撤离。",
+      "reward_points": 20
+    },
+    {
+      "id": "save_chen",
+      "kind": "side",
+      "name": "老邻居",
+      "desc": "402 的陈叔把自己锁在屋里。如果你能拿到他需要的降压药，他会告诉你一些事。",
+      "hint_active": "在值班室药柜找到降压药，交给陈叔。",
+      "reward_points": 10
+    },
+    {
+      "id": "clear_lobby",
+      "kind": "side",
+      "name": "清道夫",
+      "desc": "尸王堵住了大门。要撤离，就得先解决它。",
+      "hint_active": "击败盘踞在大厅的尸王。",
+      "reward_points": 25
+    }
+  ],
+  "clues": [
+    {
+      "id": "duty_roster",
+      "text": "沾血的排班表。九月十三号的夜班，四个名字，前三个被人用指甲划烂了，最后一个还在 ——「周建国」。表格边角有半个血手印，手指的方向朝着大门。"
+    },
+    {
+      "id": "duty_note",
+      "text": "写了一半的工作日志。最后一页只有一行字，写到一半停了：\n「22:40 接到上级通知，要求 —— 」\n笔尖在纸上按出了一个深深的墨点。写字的人没有慌。"
+    },
+    {
+      "id": "twenty_shoes",
+      "text": "二十来双鞋，摆得很整齐，像是有人让他们脱下来的。鞋头都朝着同一个方向：通往外面的方向。旁边还有叠好的防化服和空弹壳。"
+    },
+    {
+      "id": "seal_912",
+      "text": "黄色封条，印着「危险区域 禁止入内」，落款日期是**九月十二日**。而你手里的排班表是九月十三号的。\n封条比出事早一天。"
+    },
+    {
+      "id": "blood_words",
+      "text": "门内侧，有人用手指蘸血写了三个字：「别开门」。字迹往下拖得很长，最后一笔拖了将近一尺。"
+    },
+    {
+      "id": "boss_weakness",
+      "text": "陈叔说的：大厅里那个东西，以前是这儿的保安，姓周。他左边胳膊不行 —— 那是旧伤，变异之后也没长好。"
+    }
+  ]
+}
